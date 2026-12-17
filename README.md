@@ -25,6 +25,8 @@ A collection of data analysis and machine-learning projects. The repository curr
 
 **Report:** [E-News Express notebook (HTML)](ENews_Express_Learner_Notebook_Full_Code_Kiranmai_Gunta.html)
 
+**Colab:** [Open the report in Google Colab](https://colab.research.google.com/github/kgunta9126/DataScience-GenAI/blob/main/colab_notebooks/ENews_Express_Learner_Notebook_Full_Code_Kiranmai_Gunta.ipynb)
+
 ## EasyVisa — visa certification prediction
 
 **Question.** Can application information help identify factors associated with employment visa certification and support earlier application review?
@@ -36,6 +38,8 @@ A collection of data analysis and machine-learning projects. The repository curr
 **Keywords:** classification, visa certification, class imbalance, SMOTE, recall, feature importance, model evaluation, fairness.
 
 **Report:** [EasyVisa notebook (HTML)](EasyVisa_FullCode_Solution_KiranmaiGunta05102026.html)
+
+**Colab:** [Open the report in Google Colab](https://colab.research.google.com/github/kgunta9126/DataScience-GenAI/blob/main/colab_notebooks/EasyVisa_FullCode_Solution_KiranmaiGunta05102026.ipynb)
 
 ## FoodHub — food-ordering analysis
 
@@ -59,6 +63,8 @@ A collection of data analysis and machine-learning projects. The repository curr
 
 **Report:** [INN Hotels notebook (HTML)](INN_Hotels_DecisionTree_Analysis_FullCode_Kiranmai.html)
 
+**Colab:** [Open the report in Google Colab](https://colab.research.google.com/github/kgunta9126/DataScience-GenAI/blob/main/colab_notebooks/INN_Hotels_DecisionTree_Analysis_FullCode_Kiranmai.ipynb)
+
 ## ReCell — used-device price modeling
 
 **Question.** Which device and market attributes are associated with the resale price of used phones and tablets?
@@ -71,6 +77,8 @@ A collection of data analysis and machine-learning projects. The repository curr
 
 **Report:** [ReCell report (HTML)](ReCell_Final_Report_Kiranmai_Gunta.html)
 
+**Colab:** [Open the report in Google Colab](https://colab.research.google.com/github/kgunta9126/DataScience-GenAI/blob/main/colab_notebooks/ReCell_Final_Report_Kiranmai_Gunta.ipynb)
+
 ## Trade&Ahead — stock segmentation
 
 **Question.** Can listed stocks be grouped into interpretable profiles to support risk-aware portfolio research?
@@ -82,6 +90,8 @@ A collection of data analysis and machine-learning projects. The repository curr
 **Keywords:** unsupervised learning, K-Means, hierarchical clustering, Ward linkage, silhouette analysis, stock segmentation, risk profiles.
 
 **Reports:** [Trade&Ahead notebook (HTML)](Trade%20Ahead-USL_Project_LearnerNotebook_FullCode_Kiranmai.html) · [Duplicate copy (HTML)](USL_Project_LearnerNotebook_FullCode_Kiranmai.html)
+
+**Colab:** [Open Trade&Ahead in Google Colab](https://colab.research.google.com/github/kgunta9126/DataScience-GenAI/blob/main/colab_notebooks/Trade%20Ahead-USL_Project_LearnerNotebook_FullCode_Kiranmai.ipynb) · [Open duplicate in Google Colab](https://colab.research.google.com/github/kgunta9126/DataScience-GenAI/blob/main/colab_notebooks/USL_Project_LearnerNotebook_FullCode_Kiranmai.ipynb)
 
 ## Notes
 
