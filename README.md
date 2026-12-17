@@ -2,6 +2,8 @@
 
 A collection of data analysis and machine-learning projects. The repository currently contains exported HTML notebooks and one PDF report; the source datasets are not included. Each project summary below links to its full report and highlights the question, analysis or models, and the main takeaways.
 
+Colab-ready Jupyter notebooks are available in the [`notebooks/`](notebooks/) folder. The original HTML reports are kept alongside them at the repository root.
+
 ## Project index
 
 | Project | Focus | Main methods |
@@ -23,7 +25,7 @@ A collection of data analysis and machine-learning projects. The repository curr
 
 **Keywords:** A/B testing, hypothesis testing, conversion rate, engagement, two-sample t-test, chi-square test, landing page.
 
-**Report:** [E-News Express notebook (HTML)](ENews_Express_Learner_Notebook_Full_Code_Kiranmai_Gunta.html)
+**Notebooks:** [Open in Colab](https://colab.research.google.com/github/kgunta9126/DataScience-GenAI/blob/main/notebooks/ENews_Express_Learner_Notebook_Full_Code_Kiranmai_Gunta.ipynb) · [.ipynb file](notebooks/ENews_Express_Learner_Notebook_Full_Code_Kiranmai_Gunta.ipynb) · [HTML report](ENews_Express_Learner_Notebook_Full_Code_Kiranmai_Gunta.html)
 
 ## EasyVisa — visa certification prediction
 
@@ -35,7 +37,7 @@ A collection of data analysis and machine-learning projects. The repository curr
 
 **Keywords:** classification, visa certification, class imbalance, SMOTE, recall, feature importance, model evaluation, fairness.
 
-**Report:** [EasyVisa notebook (HTML)](EasyVisa_FullCode_Solution_KiranmaiGunta05102026.html)
+**Notebooks:** [Open in Colab](https://colab.research.google.com/github/kgunta9126/DataScience-GenAI/blob/main/notebooks/EasyVisa_FullCode_Solution_KiranmaiGunta05102026.ipynb) · [.ipynb file](notebooks/EasyVisa_FullCode_Solution_KiranmaiGunta05102026.ipynb) · [HTML report](EasyVisa_FullCode_Solution_KiranmaiGunta05102026.html)
 
 ## FoodHub — food-ordering analysis
 
@@ -57,7 +59,7 @@ A collection of data analysis and machine-learning projects. The repository curr
 
 **Keywords:** cancellation prediction, classification, decision tree, logistic regression, feature importance, recall, hotel revenue.
 
-**Report:** [INN Hotels notebook (HTML)](INN_Hotels_DecisionTree_Analysis_FullCode_Kiranmai.html)
+**Notebooks:** [Open in Colab](https://colab.research.google.com/github/kgunta9126/DataScience-GenAI/blob/main/notebooks/INN_Hotels_DecisionTree_Analysis_FullCode_Kiranmai.ipynb) · [.ipynb file](notebooks/INN_Hotels_DecisionTree_Analysis_FullCode_Kiranmai.ipynb) · [HTML report](INN_Hotels_DecisionTree_Analysis_FullCode_Kiranmai.html)
 
 ## ReCell — used-device price modeling
 
@@ -69,7 +71,7 @@ A collection of data analysis and machine-learning projects. The repository curr
 
 **Keywords:** regression, used-device pricing, resale value, feature analysis, model assumptions, inventory strategy.
 
-**Report:** [ReCell report (HTML)](ReCell_Final_Report_Kiranmai_Gunta.html)
+**Notebooks:** [Open in Colab](https://colab.research.google.com/github/kgunta9126/DataScience-GenAI/blob/main/notebooks/ReCell_Final_Report_Kiranmai_Gunta.ipynb) · [.ipynb file](notebooks/ReCell_Final_Report_Kiranmai_Gunta.ipynb) · [HTML report](ReCell_Final_Report_Kiranmai_Gunta.html)
 
 ## Trade&Ahead — stock segmentation
 
@@ -81,7 +83,9 @@ A collection of data analysis and machine-learning projects. The repository curr
 
 **Keywords:** unsupervised learning, K-Means, hierarchical clustering, Ward linkage, silhouette analysis, stock segmentation, risk profiles.
 
-**Reports:** [Trade&Ahead notebook (HTML)](Trade%20Ahead-USL_Project_LearnerNotebook_FullCode_Kiranmai.html) · [Duplicate copy (HTML)](USL_Project_LearnerNotebook_FullCode_Kiranmai.html)
+**Notebooks:** [Trade&Ahead in Colab](https://colab.research.google.com/github/kgunta9126/DataScience-GenAI/blob/main/notebooks/Trade%20Ahead-USL_Project_LearnerNotebook_FullCode_Kiranmai.ipynb) · [.ipynb file](notebooks/Trade%20Ahead-USL_Project_LearnerNotebook_FullCode_Kiranmai.ipynb) · [Duplicate copy in Colab](https://colab.research.google.com/github/kgunta9126/DataScience-GenAI/blob/main/notebooks/USL_Project_LearnerNotebook_FullCode_Kiranmai.ipynb) · [.ipynb file](notebooks/USL_Project_LearnerNotebook_FullCode_Kiranmai.ipynb)
+
+**HTML reports:** [Trade&Ahead notebook](Trade%20Ahead-USL_Project_LearnerNotebook_FullCode_Kiranmai.html) · [Duplicate copy](USL_Project_LearnerNotebook_FullCode_Kiranmai.html)
 
 ## Notes
 
